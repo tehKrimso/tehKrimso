@@ -1,16 +1,18 @@
-## Hi there 👋
+I am a games developer with hands-on experience in gameplay system design, technical architecture, prototyping and delivering gameplay features and development tools. 
 
-<!--
-**tehKrimso/tehKrimso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently working fulltime as Senior Technical Game Designer. Over the past several years I have been working on multiplayer and live-service project built with Unity DOTS/ECS, taking ownership of technical system design of gameplay systems, improving development pipelines and leading a team of Technical Designers.
 
-Here are some ideas to get you started:
+On my free time I enjoy learning new things, design and prototype gameplay systems and participate in gamejams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on learning Unreal Engine 5.
+
+My prototypes and jam games:
+- WIP [Test Gameplay Mechanics Prototype Playground, UE5](https://github.com/tehKrimso/ToOvercome)
+- [Shooter prototype, UE5](https://github.com/tehKrimso/UE_Shooter)
+- [«Tanks» prototype, UE5](https://github.com/tehKrimso/UE_ToonTanks)
+- [HeroesLastHope, BanzaiGameJam9, Unity](https://github.com/tehKrimso/bgj9)
+- [Echo of Lumina, BanzaiGameJam8, Unity](https://github.com/tehKrimso/bgj8)
+- [Turn Based Strategy, Unity](https://github.com/tehKrimso/TurnBased)
+
+
+
