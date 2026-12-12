@@ -12,7 +12,7 @@ My prototypes and jam games:
 - [«Tanks» prototype, UE5](https://github.com/tehKrimso/UE_ToonTanks)
 - [HeroesLastHope, BanzaiGameJam9, Unity](https://github.com/tehKrimso/bgj9)
 - [Echo of Lumina, BanzaiGameJam8, Unity](https://github.com/tehKrimso/bgj8)
-- [Turn Based Strategy, Unity](https://github.com/tehKrimso/TurnBased)
+- [Turn Based Strategy prototype, Unity](https://github.com/tehKrimso/TurnBased)
 
 
 
